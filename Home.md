@@ -7,14 +7,14 @@ In this blog post, we will delve into the findings of our analysis and attempt t
 
 
 
-    ! [image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/fb4a0471-ad3b-47e7-9dc7-2fffc7c9a822)
+    ![image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/fb4a0471-ad3b-47e7-9dc7-2fffc7c9a822)
 
 
 
-    ! [image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/1e2aaf44-b973-4aa6-90e8-8e140e947b5b)
+    ![image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/1e2aaf44-b973-4aa6-90e8-8e140e947b5b)
 
 
-    ! [image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/52e42133-d94b-4de5-927b-5f24a484d54b)
+    ![image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/52e42133-d94b-4de5-927b-5f24a484d54b)
 
 The figures above shows the number of fatalities caused by each conflict type in Sudan during the specified time period (15th April to 23rd June 2023). The event types are represented on the x-axis, while the number of fatalities is represented on the y-axis.
 From the bar charts, we can observe that the conflict type with the highest number of fatalities is “Battles” specifically "Armed Clash," followed by "Violence against Civilian" and "Remote Violence." These three conflict types account for the majority of the fatalities during the analyzed period.
