@@ -29,6 +29,9 @@ On the other hand, "Protests" and "Riots" show relatively lower numbers of fatal
 
   ![image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/da0a7381-4353-41b6-bd46-76f04becd773)
 
+The figures above illustrate the number of fatalities in each region or state of Sudan during the specified time period (15th April to 23rd June 2023). Each state is represented on the x-axis, while the number of fatalities is depicted on the y-axis.
+From the bar charts, we can observe that certain regions have experienced a higher number of fatalities compared to others. The state with the highest number of fatalities is indicated by “West Darfur”, followed by Khartoum and North Kordofan. These regions have been severely affected by the conflict, with a significant loss of life during the analyzed period.
+On the other hand, Kassala and Aljazeera show relatively lower numbers of fatalities compared to the rest of the regions. This suggests that these areas have experienced relatively less violence and conflict-related casualties during the specified time period.
 
 ### Number of Events
 
