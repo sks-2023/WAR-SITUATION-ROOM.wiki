@@ -33,7 +33,11 @@ The figures above illustrate the number of fatalities in each region or state of
 From the bar charts, we can observe that certain regions have experienced a higher number of fatalities compared to others. The state with the highest number of fatalities is indicated by “West Darfur”, followed by Khartoum and North Kordofan. These regions have been severely affected by the conflict, with a significant loss of life during the analyzed period.
 On the other hand, Kassala and Aljazeera show relatively lower numbers of fatalities compared to the rest of the regions. This suggests that these areas have experienced relatively less violence and conflict-related casualties during the specified time period.
 
-### Number of Events
+### Number of Events:
+
+By analyzing the bar charts, we can identify the event types that were most prevalent during this period. "Armed Clash" emerges as the most frequent conflict event, indicating direct conflicts between armed groups in Sudan. It is followed by "looting\property destruction " and "Attack," which also had a considerable number of incidents. 
+Understanding the distribution of conflict events is crucial for comprehending the nature and dynamics of the Sudan conflict. It provides valuable insights into the types of violence prevalent in the region, the areas most affected, is Khartoum, North Darfur and South Darfur.  By studying these patterns, policymakers and stakeholders can develop targeted strategies to address specific conflict event types and work towards sustainable peace and stability in Sudan.
+
 
    ![image](https://github.com/sks-2023/WAR-SITUATION-ROOM/assets/136929230/fc694764-6096-494e-9488-d81295179eb4)
 
