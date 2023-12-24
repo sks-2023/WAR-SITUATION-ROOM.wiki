@@ -23,6 +23,6 @@ Explore the dynamics of conflicts and fatalities in Sudan since the war began, i
 
 ###  November 15 - 8 December 2023
 
-[November Map] (https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/November.html)
+ [November Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/November.html)
 
 ---
