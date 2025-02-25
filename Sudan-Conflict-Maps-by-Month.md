@@ -31,4 +31,54 @@ Explore the dynamics of conflicts and fatalities in Sudan since the war began, i
  [December Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/jan.html)
 
 
+###  January  15 2023 - 14 February 2024
+
+ [January Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/February2024.html)
+
+###  February 15 2023 - 14 March 2024
+
+ [February Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/March2024.html)
+
+###  March   15 2023 - 14 April 2024
+
+ [March Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/April2024.html)
+
+###  April  15 2023 - 14 May 2024
+
+ [April Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/May2024.html)
+
+###  May  15 2023 - 14 June 2024
+
+ [May Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/june2024.html)
+
+###  June  15 2023 - 14 July 2024
+
+ [June Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/july2024.html)
+
+###  July 15 2023 - 14 August 2024
+
+ [July Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/september2024.html)
+
+###  August  15 2023 - 14 September 2024
+
+ [August Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/October2024.html)
+
+###  September 15 2023 - 14 October 2024
+
+ [September Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/November2024.html)
+
+###  October  15 2023 - 14 November 2024
+
+ [October Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/December2024.html)
+
+###  November  15 2023 - 14 December 2024
+
+ [November Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/January2025.html)
+
+###  December  15 2023 - 14 January 2025
+
+ [December Map](https://raw.githack.com/sks-2023/WAR-SITUATION-ROOM/main/Feb25.html)
+
+
+
 ---
